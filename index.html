@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio Clipboard — Ayas</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&family=Patrick+Hand&family=Plus+Jakarta+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./style.css">
+    <style>
+        /* Fallback dasar agar layout tetap rapi meski CSS eksternal belum terbaca */
+        img { max-width: 100%; height: auto; display: block; }
+    </style>
+</head>
+<body>
+
+    <div class="clipboard-frame">
+        <div class="clipboard-clip">
+            <div class="clip-hole"></div>
+        </div>
+
+        <div class="side-sticker sticker-frog" title="Halo!">🐸</div>
+        <div class="side-sticker sticker-smile" title="Keep Smile!">😊</div>
+        <div class="side-sticker sticker-star">✦</div>
+
+        <div class="paper-sheet">
+            <header class="paper-nav">
+                <div class="nav-left-group">
+                    <div class="date-tag">2026 • PORTOFOLIO</div>
+                    <div class="music-player">
+                        <audio id="bgMusic" src="./music.mpeg" type="audio/mpeg" loop preload="metadata"></audio>
+                        <button type="button" id="musicToggleBtn" class="music-btn" aria-label="Putar atau jeda musik">
+                            🎵 Putar Lagu
+                        </button>
+                    </div>
+                </div>
+
+                <nav class="tab-buttons" id="tabButtons">
+                    <button type="button" class="tab-btn active" data-slide="0">Profil & CV</button>
+                    <button type="button" class="tab-btn" data-slide="1">Pengalaman & Pendidikan</button>
+                    <button type="button" class="tab-btn" data-slide="2">Kemampuan</button>
+                    <button type="button" class="tab-btn" data-slide="3">Rangkuman Partisi</button>
+                    <button type="button" class="tab-btn" data-slide="4">Kontak</button>
+                </nav>
+            </header>
+
+            <main class="slides-viewport">
+                <div class="page-transition-flash" id="pageFlash"></div>
+                <div class="slides-track" id="slidesTrack">
+
+                    <!-- SLIDE 0: HEADER PORTFOLIO & TENTANG SAYA -->
+                    <section class="slide is-active" id="slide-0">
+                        <div class="hero-banner">
+                            <span class="mini-label">WEB</span>
+                            <h1 class="scrapbook-title">
+                                <span class="letter-box bg-coral">P</span>
+                                <span class="letter-box bg-yellow">o</span>
+                                <span class="letter-box bg-mint">R</span>
+                                <span class="letter-box bg-sky">t</span>
+                                <span class="letter-box bg-pink">F</span>
+                                <span class="letter-box bg-lilac">o</span>
+                                <span class="letter-box bg-orange">l</span>
+                                <span class="letter-box bg-sky">i</span>
+                                <span class="letter-box bg-yellow">o</span>
+                            </h1>
+                            <div class="role-row">
+                                <span>RANGKUMAN PARTISI</span>
+                                <span>•</span>
+                                <span>SISTEM INFORMASI</span>
+                            </div>
+                        </div>
+
+                        <hr class="dashed-divider">
+
+                        <div class="profile-grid">
+                            <div class="polaroid-box stagger-item">
+                                <div class="metal-paperclip">📎</div>
+                                <div class="polaroid-photo">
+                                    <img src="./photo.jpeg" alt="Foto profil Fahria di tepi laut">
+                                </div>
+                                <div class="polaroid-caption">Ayas ✨</div>
+                            </div>
+
+                            <div class="intro-details stagger-item">
+                                <div class="handwriting-heading">Hey everyone, I'm <span class="highlight-name">FAHRIA ANUGRAH PARASWATI</span></div>
+                                <p class="bio-text">
+                                    Saya mahasiswa Program Studi <strong>Sistem Informasi</strong> yang senang mencaritahu tentang perkembangan teknologi di era digital sekarang, terutama dalam hal <strong>web programming</strong> dan <strong>UI/UX design</strong>. Saya juga aktif mengikuti seminar dan diskusi untuk memperluas wawasan serta mengasah kemampuan komunikasi.
+
+                                <div class="quick-contact-box">
+                                    <div class="contact-heading">Quick Contact</div>
+                                    <ul class="contact-mini-list">
+                                        <li>📱 <strong>WhatsApp:</strong> <a href="https://wa.me/6282213701336" target="_blank" rel="noopener">+62 822-137-01336</a></li>
+                                        <li>📸 <strong>Instagram:</strong> <a href="https://instagram.com/fahriaanug" target="_blank" rel="noopener">@fahriaanug</a></li>
+                                        <li>📍 <strong>Domisili:</strong> Pontianak, Kalimantan Barat</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+
+                    <!-- SLIDE 1: PENDIDIKAN & PENGALAMAN -->
+                    <section class="slide" id="slide-1">
+                        <div class="two-col-layout">
+                            <div class="notebook-block stagger-item">
+                                <div class="block-ribbon bg-sky">EDUCATION / PENDIDIKAN</div>
+                                <div class="entry-card">
+                                    <span class="year-pill bg-yellow">2026 - Sekarang</span>
+                                    <h3>Universitas Tanjungpura</h3>
+                                    <p class="sub-role">S1 Sistem Informasi — Fakultas MIPA</p>
+                                    <p class="desc-text">Mempelajari dasar sistem informasi, pemrograman terstruktur, dan analisis kebutuhan pengguna.</p>
+                                </div>
+                                <div class="entry-card">
+                                    <span class="year-pill bg-mint">2023 - 2026</span>
+                                    <h3>SMA Negeri 2 (SMANDA)</h3>
+                                    <p class="sub-role">Pendidikan Menengah Atas</p>
+                                    <p class="desc-text">Aktif dalam kegiatan akademik, diskusi kelompok, dan pengembangan minat digital.</p>
+                                </div>
+                            </div>
+
+                            <div class="notebook-block stagger-item">
+                                <div class="block-ribbon bg-coral">EXPERIENCE / PENGALAMAN</div>
+                                <div class="entry-card">
+                                    <span class="year-pill bg-pink">2026 - Sekarang</span>
+                                    <h3>UI/UX designer & Perencana Konsep Aplikasi</h3>
+                                    <p class="sub-role">Proyek Startup & Aplikasi Lokal</p>
+                                    <p class="desc-text">Merancang tampilan antarmuka aplikasi ramah pengguna serta alur fitur platform digital.</p>
+                                </div>
+                                <div class="entry-card">
+                                    <span class="year-pill bg-lilac">2026</span>
+                                    <h3>Tim Diskusi & Presentasi Akademik</h3>
+                                    <p class="sub-role">Kegiatan Perkuliahan & Seminar</p>
+                                    <p class="desc-text">Menyusun materi studi kasus, rangkuman diskusi, dan mempresentasikan solusi bersama tim.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+
+                    <!-- SLIDE 2: KEMAMPUAN -->
+                    <section class="slide" id="slide-2">
+                        <div class="skills-layout">
+                            <div class="sticky-note-yellow stagger-item">
+                                <div class="push-pin">📌</div>
+                                <div class="block-ribbon bg-orange">TECHNICAL SKILLS</div>
+                                <div class="badge-grid">
+                                    <div class="tool-badge bg-coral">HTML5</div>
+                                    <div class="tool-badge bg-sky">CSS3</div>
+                                    <div class="tool-badge bg-yellow">JavaScript</div>
+                                    <div class="tool-badge bg-mint">Python</div>
+                                    <div class="tool-badge bg-lilac">C++</div>
+                                    <div class="tool-badge bg-pink">Figma / Canva</div>
+                                </div>
+                                <p class="sticky-caption">Mampu membangun halaman web responsif, logika dasar pemrograman, dan prototipe antarmuka.</p>
+                            </div>
+
+                            <div class="personal-skills-card stagger-item">
+                                <div class="block-ribbon bg-mint">PERSONAL SKILLS</div>
+                                <div class="tag-cloud">
+                                    <span class="skill-pill bg-yellow">Creative Thinking</span>
+                                    <span class="skill-pill bg-pink">Teamwork</span>
+                                    <span class="skill-pill bg-sky">Time Management</span>
+                                    <span class="skill-pill bg-lilac">Public Speaking</span>
+                                    <span class="skill-pill bg-orange">Notulensi & Rangkuman</span>
+                                    <span class="skill-pill bg-mint">Willing to Learn</span>
+                                </div>
+                                <div class="language-box">
+                                    <h4>BAHASA / LANGUAGE</h4>
+                                    <p>🇮🇩 <strong>Bahasa Indonesia</strong> — Penutur Aktif</p>
+                                    <p>🇬🇧 <strong>Bahasa Inggris</strong> — Pemahaman Dasar & Menengah</p>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+
+                    <!-- SLIDE 3: RANGKUMAN PARTISI -->
+                    <section class="slide" id="slide-3">
+                        <div class="journal-top stagger-item">
+                            <div>
+                                <div class="block-ribbon bg-lilac">PARTISI NOTES</div>
+                                <p class="journal-subtitle">Rangkuman partisi yang saya ikuti.</p>
+                            </div>
+                            <div class="filter-pills">
+                                <button type="button" class="f-btn active" data-filter="all">Semua</button>
+                                <button type="button" class="f-btn" data-filter="seminar">Rangkuman Partisi 1</button>
+                                <button type="button" class="f-btn" data-filter="daily">Rangkuman Partisi 2</button>
+                            </div>
+                        </div>
+
+                        <div class="notes-grid" id="notesGrid">
+                            <article class="note-card stagger-item" data-category="seminar">
+                                <span class="note-tag bg-sky">Rangkuman Partisi 1</span>
+                                <span class="note-date">Nabil Nur Fauzan & Syukri</span>
+                                <h3>Tentang HMSI</h3>
+                                <p>Sejarah HMSI (sejak 23 Juli 2016) sebagai wadah komunikasi, info lomba, serta penghubung akademik dan non-akademik mahasiswa SI MIPA yang inovatif dan adaptif.</p>
+                                <button type="button" class="open-note-btn" onclick="openNoteModal('Tentang HMSI', 'Rangkuman Partisi 1 • Nabil Nur Fauzan & Syukri', 'Poin utama yang saya rangkum dari sesi partisi dan diskusi:\n\n1. HMSI didirikan pada tanggal 23 Juli 2016.\n2. Fungsi HMSI sebagai wadah komunikasi dan informasi.\n3. Peran HMSI dalam menghubungkan akademik dan non-akademik.')">Baca Rangkuman →</button>
+                            </article>
+
+                            <article class="note-card stagger-item" data-category="daily">
+                                <span class="note-tag bg-pink">Rangkuman Partisi 2</span>
+                                <span class="note-date">Devi Gusmita, S.Kom., M.Kom.</span>
+                                <h3>Sistem Informasi</h3>
+                                <p>Sinergi teknologi, manajemen, dan bisnis, serta etika komunikasi kampus (sopan santun dan menghubungi di jam kerja).</p>
+                                <button type="button" class="open-note-btn" onclick="openNoteModal('Sistem Informasi', 'Rangkuman Partisi 2 • Devi Gusmita, S.Kom., M.Kom.', 'Poin utama yang saya rangkum dari sesi partisi dan diskusi:\n\n1. Sistem Informasi merupakan hubungan antara Teknologi, Manajemen dan Bisnis.\n2. Etika dalam berkomunikasi di lingkungan perkuliahan.\n3. Pentingnya memperhatikan sopan santun dalam menyampaikan suatu gagasan.')">Baca Rangkuman →</button>
+                            </article>
+
+                            <article class="note-card stagger-item" data-category="daily">
+                                <span class="note-tag bg-pink">Rangkuman Partisi 2</span>
+                                <span class="note-date">Irwansyah</span>
+                                <h3>Public Speaking</h3>
+                                <p>Cara memengaruhi audiens lewat penampilan rapi, bahasa terstruktur, kontak mata, dan gesture yang meyakinkan.</p>
+                                <button type="button" class="open-note-btn" onclick="openNoteModal('Public Speaking', 'Rangkuman Partisi 2 • Irwansyah', 'Poin utama yang saya rangkum dari sesi partisi dan diskusi:\n\n1. Public speaking adalah teknik untuk memengaruhi pendengar.\n2. Penampilan yang rapih dan tata bahasa yang terstruktur penting.\n3. Kontak mata dan gesture saat berbicara juga sangat penting.')">Baca Rangkuman →</button>
+                            </article>
+
+                            <article class="note-card stagger-item" data-category="seminar">
+                                <span class="note-tag bg-mint">Rangkuman Partisi 1</span>
+                                <span class="note-date">Fitri</span>
+                                <h3>Psikologi</h3>
+                                <p>Menjaga kesehatan mental saat transisi SMA ke kuliah dan refleksi diri lewat Kompas Jiwa (titik balik, modal awal, celah pertumbuhan, potensi diri, dan arah hidup).</p>
+                                <button type="button" class="open-note-btn" onclick="openNoteModal('Psikologi', 'Rangkuman Partisi 1 • Fitri', 'Poin utama yang saya rangkum dari sesi partisi dan diskusi:\n\n1. Pentingnya menjaga kesehatan psikologi pada mahasiswa.\n2. Masa transisi dari SMA ke Perkuliahan membawa tekanan besar.\n3. Mengenal diri lebih dalam melalui penulisan pengalaman.')">Baca Rangkuman →</button>
+                            </article>
+                        </div>
+                    </section>
+
+                    <!-- SLIDE 4: KONTAK -->
+                    <section class="slide" id="slide-4">
+                        <div class="contact-card-full stagger-item">
+                            <span class="mini-label bg-yellow">GET IN TOUCH!</span>
+                            <h2 class="handwriting-heading big">Mari Terhubung & Saling Berdiskusi ✨</h2>
+                            <p class="contact-desc">Silakan hubungi saya melalui WhatsApp atau Instagram untuk diskusi, bertukar pikiran, atau sekadar menyapa!</p>
+
+                            <div class="contact-links-wrapper">
+                                <a href="https://wa.me/6282213701336" target="_blank" rel="noopener" class="big-contact-btn bg-mint">
+                                    <span class="icon">💬</span>
+                                    <div>
+                                        <small>Chat WhatsApp</small>
+                                        <strong>+62 822-1370-1336</strong>
+                                    </div>
+                                </a>
+
+                                <a href="https://instagram.com/fahriaanug" target="_blank" rel="noopener" class="big-contact-btn bg-pink">
+                                    <span class="icon">📸</span>
+                                    <div>
+                                        <small>Follow Instagram</small>
+                                        <strong>@fahriaanug</strong>
+                                    </div>
+                                </a>
+                            </div>
+                        </div>
+                    </section>
+
+                </div>
+            </main>
+
+            <footer class="paper-footer">
+                <button type="button" id="prevSlideBtn" class="nav-arrow-btn">← Sebelumnya</button>
+                <span id="pageIndicator" class="page-counter">Halaman 1 dari 5</span>
+                <button type="button" id="nextSlideBtn" class="nav-arrow-btn">Berikutnya →</button>
+            </footer>
+
+        </div>
+    </div>
+
+    <div class="note-modal-overlay" id="noteModal">
+        <div class="note-modal-paper">
+            <button type="button" class="close-modal-btn" onclick="closeNoteModal()">✕</button>
+            <span class="modal-category" id="modalCategory">Kategori</span>
+            <h3 class="modal-heading" id="modalHeading">Judul</h3>
+            <p class="modal-text" id="modalText">Isi catatan...</p>
+        </div>
+    </div>
+
+    <script src="./script.js"></script>
+</body>
+</html>
